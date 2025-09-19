@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background: white;
+    border-bottom: 1px rgb(200, 200, 200) solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0px 10px;
+}
+
+.brand {
+    letter-spacing: -1px;
+    color: Black;
+    text-decoration: none;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.nav-links li:last-child {
+    margin-right: 0;
+}
+
+.link-item {
+    list-style: none;
+}
+
+.link-item a {
+    color: black;
+    text-decoration: none;
+}
+
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#newsletter {
+    background-color: rgb(212, 154, 158);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 500px;
+    gap: 20px;
+    padding: 20px;
+}
+
+#newsletter h2 {
+    color: white;
+    text-align: center;
+}
+
+#newsletter form {
+    width: 100%;
+}
+
+.n-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#newsletter h2 {
+    font-size: clamp(1rem, 5vw, 3rem);
+
+}
+
+#newsletter input[type='email'] {
+    width: clamp(200px, 60%, 500px);
+    padding: 10px 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    display: block;
+    transition: outline 0.3s ease-in-out;
+}
+
+#newsletter input[type='email']:focus {
+    outline: gray solid 2px;
+}
+
+#newsletter input[type='email']::placeholder {
+    color: lightgrey;
+}
+
+#newsletter button[type='submit'] {
+    width: clamp(5rem, 10vw, 20rem);
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    transition: transform 0.3s ease-in-out, border 0.4s ease-in-out;
+}
+
+#newsletter button[type='submit']:hover {
+    background-color: rgb(232, 232, 232);
+    transform: scale(1.02);
+}
